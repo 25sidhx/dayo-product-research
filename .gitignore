@@ -1,0 +1,16 @@
+# Build artifacts
+.DS_Store
+node_modules/
+dist/
+build/
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Secrets
+.env
+.env.local
+.env.*.local
